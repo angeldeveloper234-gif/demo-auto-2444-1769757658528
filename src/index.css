@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+    --color-background: #050505;
+    --color-foreground: #E5E5E5;
+
+    --color-primary: #D4AF37;
+    --color-primary-foreground: #000000;
+
+    --color-muted: #1a1a1a;
+    --color-muted-foreground: #a3a3a3;
+
+    --color-card: #0a0a0a;
+    --color-card-foreground: #E5E5E5;
+
+    --color-border: #333333;
+
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+
+    --radius-lg: 0.5rem;
+    --radius-md: 0.375rem;
+    --radius-sm: 0.25rem;
+}
+
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        @apply antialiased bg-background text-foreground font-sans;
+    }
+
+    body {
+        @apply min-h-screen overflow-x-hidden bg-[#050505];
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-serif;
+    }
+}
+
+@layer utilities {
+    .glass-panel {
+        @apply bg-zinc-900/40 backdrop-blur-md border border-white/10;
+    }
+    
+    .text-gold {
+        color: #D4AF37;
+    }
+    
+    .bg-gold {
+        background-color: #D4AF37;
+    }
+    
+    .border-gold {
+        border-color: #D4AF37;
+    }
+}
